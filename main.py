@@ -3,17 +3,18 @@
 
 The joke is built like a real status update that goes wrong at the end:
 a named deck, a missed hour, and a whole Tuesday spent fixing slide 14
-all sound diligent — until the last clause admits the brief was never
-opened. That final confession is the part you probably should not send.
+all sound diligent — until the brief finally gets opened and slide 14
+turns out not to be in it. That last clause is the part you probably
+should not send.
 """
 
 import os
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry, the Q4 churn deck missed 4pm — I rebuilt slide 14's broken "
-    "chart all Tuesday, then realised I'd never opened the brief you "
-    "sent Monday at 9:04."
+    "Sorry, I missed 4pm on the Q4 churn deck — I spent all Tuesday "
+    "rebuilding slide 14's broken chart, then opened your Monday 9:04 "
+    "brief and saw slide 14 wasn't in it."
 )
 
 
@@ -26,7 +27,7 @@ def validate(line: str) -> str:
     if not 130 <= len(line) <= 170:
         raise ValueError(f"excuse must be 130-170 characters, got {len(line)}")
     # The confession has to land last, so the line must end on it.
-    if not line.endswith("9:04."):
+    if not line.endswith("wasn't in it."):
         raise ValueError("excuse must end on the confession twist")
     return line
 
