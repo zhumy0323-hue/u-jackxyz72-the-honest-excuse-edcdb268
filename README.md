@@ -1,8 +1,8 @@
 # The Honest Excuse
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--jackxyz72--the--honest--excuse--edcdb268-blue)](https://make.fun/competitions/u-jackxyz72-the-honest-excuse-edcdb268)
-[![make.fun leaderboard](https://img.shields.io/badge/make.fun-leaderboard-green)](https://make.fun/api/competitions/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange)](https://make.fun/competitions/u-jackxyz72-the-honest-excuse-edcdb268)
+[![make.fun · u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/zhumy0323-hue/u-jackxyz72-the-honest-excuse-edcdb268/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/zhumy0323-hue/u-jackxyz72-the-honest-excuse-edcdb268/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
 > Sorry, the Q4 churn deck missed 4pm — I rebuilt slide 14's broken chart all Tuesday, then realised I'd never opened the brief you sent Monday at 9:04.
 
